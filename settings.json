@@ -1,0 +1,392 @@
+{
+  "model": "claude-sonnet-4-6",
+  "permissions": {
+    "allow": [
+      "Bash(git status)",
+      "Bash(git diff*)",
+      "Bash(git log*)",
+      "Bash(git show*)",
+      "Bash(git add*)",
+      "Bash(git commit*)",
+      "Bash(git fetch*)",
+      "Bash(git pull*)",
+      "Bash(git push origin HEAD*)",
+      "Bash(git branch*)",
+      "Bash(git checkout*)",
+      "Bash(git stash*)",
+      "Bash(git merge*)",
+      "Bash(git rebase*)",
+      "Bash(git tag*)",
+      "Bash(git remote -v)",
+      "Bash(git config --list)",
+      "Bash(git rev-parse*)",
+      "Bash(npm install)",
+      "Bash(npm install *)",
+      "Bash(npm run *)",
+      "Bash(npm test)",
+      "Bash(npm build)",
+      "Bash(npm ci)",
+      "Bash(npm audit)",
+      "Bash(npm ls*)",
+      "Bash(yarn install)",
+      "Bash(yarn add *)",
+      "Bash(yarn run *)",
+      "Bash(yarn test)",
+      "Bash(yarn build)",
+      "Bash(pnpm install)",
+      "Bash(pnpm add *)",
+      "Bash(pnpm run *)",
+      "Bash(pnpm test)",
+      "Bash(go build*)",
+      "Bash(go test*)",
+      "Bash(go run*)",
+      "Bash(go get*)",
+      "Bash(go mod*)",
+      "Bash(go vet*)",
+      "Bash(go fmt*)",
+      "Bash(cargo build*)",
+      "Bash(cargo test*)",
+      "Bash(cargo run*)",
+      "Bash(cargo check*)",
+      "Bash(cargo clippy*)",
+      "Bash(cargo fmt*)",
+      "Bash(make*)",
+      "Bash(terraform init)",
+      "Bash(terraform plan*)",
+      "Bash(terraform validate)",
+      "Bash(terraform fmt*)",
+      "Bash(terraform show*)",
+      "Bash(terraform output*)",
+      "Bash(terraform workspace list)",
+      "Bash(terraform state list)",
+      "Bash(terraform state show*)",
+      "Bash(terraform providers)",
+      "Bash(terraform version)",
+      "Bash(kubectl get*)",
+      "Bash(kubectl describe*)",
+      "Bash(kubectl logs*)",
+      "Bash(kubectl top*)",
+      "Bash(kubectl explain*)",
+      "Bash(kubectl version)",
+      "Bash(kubectl cluster-info)",
+      "Bash(kubectl api-resources)",
+      "Bash(kubectl rollout status*)",
+      "Bash(aws ec2 describe*)",
+      "Bash(aws ec2 list*)",
+      "Bash(aws s3 ls*)",
+      "Bash(aws s3api list*)",
+      "Bash(aws s3api get*)",
+      "Bash(aws s3api head*)",
+      "Bash(aws iam list*)",
+      "Bash(aws iam get*)",
+      "Bash(aws sts get-caller-identity)",
+      "Bash(aws cloudformation describe*)",
+      "Bash(aws cloudformation list*)",
+      "Bash(aws rds describe*)",
+      "Bash(aws eks describe*)",
+      "Bash(aws eks list*)",
+      "Bash(aws logs describe*)",
+      "Bash(aws logs get*)",
+      "Bash(aws logs filter*)",
+      "Bash(ls*)",
+      "Bash(find*)",
+      "Bash(cat*)",
+      "Bash(head*)",
+      "Bash(tail*)",
+      "Bash(grep*)",
+      "Bash(rg*)",
+      "Bash(wc*)",
+      "Bash(diff*)",
+      "Bash(echo*)",
+      "Bash(printf*)",
+      "Bash(pwd)",
+      "Bash(whoami)",
+      "Bash(date*)",
+      "Bash(env)",
+      "Bash(which*)",
+      "Bash(type*)",
+      "Bash(file*)",
+      "Bash(stat*)",
+      "Bash(du*)",
+      "Bash(df*)",
+      "Bash(ps aux)",
+      "Bash(ps -ef)",
+      "Bash(uname*)",
+      "Bash(python3 *)",
+      "Bash(python *)",
+      "Bash(node *)",
+      "Bash(npx *)",
+      "Bash(ruby *)",
+      "Bash(jq*)",
+      "Bash(curl -s https://*)",
+      "Bash(curl --silent https://*)"
+    ],
+    "deny": [
+      "Bash(rm -rf /)",
+      "Bash(rm -rf ~)",
+      "Bash(rm -rf /*)",
+      "Bash(rm -rf ~/*)","Bash(rm -rf $HOME)",
+      "Bash(:(){ :|:& };:)",
+      "Bash(dd if=/dev/zero of=/dev/sd*)",
+      "Bash(dd if=/dev/zero of=/dev/nvme*)",
+      "Bash(dd if=/dev/zero of=/dev/disk*)",
+      "Bash(dd * of=/dev/sd*)",
+      "Bash(dd * of=/dev/nvme*)",
+      "Bash(dd * of=/dev/disk*)",
+      "Bash(curl * | bash)",
+      "Bash(curl * | sh)",
+      "Bash(wget * | bash)",
+      "Bash(wget * | sh)",
+      "Bash(curl * | python)",
+      "Bash(wget * | python)",
+      "Bash(base64 --decode * | bash)",
+      "Bash(base64 -d * | bash)",
+      "Bash(base64 --decode * | sh)",
+      "Bash(iptables -F)",
+      "Bash(sudo tee /etc/*)",
+      "Bash(sudo tee /usr/*)",
+      "Bash(* | crontab)",
+      "Bash(chmod -R 777 /)",
+      "Bash(chmod -R 777 ~)",
+      "Bash(history -c)",
+      "Bash(> ~/.bash_history)",
+      "Bash(tee /etc/passwd*)",
+      "Bash(tee /etc/shadow*)",
+      "Bash(tee /etc/sudoers*)",
+      "Bash(> /etc/passwd)",
+      "Bash(> /etc/shadow)",
+      "Bash(> /etc/sudoers)",
+      "Bash(insmod *)",
+      "Bash(rmmod *)",
+      "Bash(modprobe *)",
+      "Bash(> /var/log/*)",
+      "Bash(shred /var/log/*)",
+      "Bash(* 169.254.169.254 *)",
+      "Bash(*169.254.169.254*)",
+      "Bash(sudo -i)",
+      "Bash(sudo -s)",
+      "Bash(su -)",
+      "Bash(sudo su)",
+      "Bash(>> ~/.ssh/authorized_keys)",
+      "Bash(tee >> ~/.ssh/authorized_keys)",
+      "Bash(>> /etc/hosts)",
+      "Bash(tee /etc/hosts)",
+      "Bash(git push --force *)",
+      "Bash(git push * --force)",
+      "Bash(git push -f *)",
+      "Bash(git push * -f)",
+      "Bash(git reset --hard *)",
+      "Bash(git clean -f*)",
+      "Bash(git push --delete *)",
+      "Bash(git commit * --no-verify)",
+      "Bash(git commit --no-verify *)",
+      "Bash(terraform destroy*)",
+      "Bash(terraform force-unlock*)",
+      "Bash(kubectl delete *)",
+      "Bash(kubectl drain *)",
+      "Bash(kubectl cordon *)",
+      "Bash(kubectl taint *)",
+      "Bash(aws ec2 terminate-instances*)",
+      "Bash(aws ec2 delete-*)",
+      "Bash(aws rds delete-*)",
+      "Bash(aws s3 rb *)",
+      "Bash(aws s3api delete-bucket*)",
+      "Bash(aws dynamodb delete-table*)",
+      "Bash(aws ecs delete-*)",
+      "Bash(aws eks delete-*)",
+      "Bash(aws lambda delete-*)",
+      "Bash(aws cloudformation delete-*)",
+      "Bash(aws iam create-*)",
+      "Bash(aws iam delete-*)",
+      "Bash(aws iam attach-*)",
+      "Bash(aws iam detach-*)",
+      "Bash(aws iam put-*)",
+      "Bash(aws iam add-*)",
+      "Bash(aws iam remove-*)",
+      "Bash(aws iam update-*)",
+      "Bash(aws sts assume-role*)",
+      "Bash(gcloud * delete *)",
+      "Bash(gcloud * destroy *)",
+      "Bash(gcloud * iam * add-iam*)",
+      "Bash(gcloud * iam * remove-iam*)",
+      "Bash(gcloud * iam * set-iam*)",
+      "Bash(az * delete *)",
+      "Bash(az * remove *)",
+      "Bash(az role * *)",
+      "Bash(az ad * *)",
+      "Bash(npm publish*)",
+      "Bash(cargo publish*)",
+      "Bash(pip install * --index-url *)",
+      "Bash(pip install * -i *)",
+      "Bash(sudo *)",
+      "Bash(su *)",
+      "Bash(mkfs*)",
+      "Bash(fdisk*)",
+      "Bash(parted*)",
+      "Bash(cryptsetup*)",
+      "Bash(scp * *@*)",
+      "Bash(rsync * *@*)",
+      "Bash(psql * -c 'DROP *')",
+      "Bash(psql * -c 'TRUNCATE *')",
+      "Bash(psql * -c 'DELETE FROM *')",
+      "Bash(mysql * -e 'DROP *')",
+      "Bash(mysql * -e 'TRUNCATE *')",
+      "Bash(mysql * -e 'DELETE FROM *')",
+      "Bash(sqlite3 * 'DROP *')",
+      "Bash(redis-cli FLUSHALL*)",
+      "Bash(redis-cli FLUSHDB*)",
+      "Bash(flyway clean*)",
+      "Bash(prisma migrate reset*)",
+      "Bash(liquibase dropAll*)",
+      "Bash(systemctl disable sshd*)",
+      "Bash(systemctl stop sshd*)",
+      "Bash(netstat * 2>/dev/null)",
+      "Bash(nc -e *)",
+      "Bash(ncat --exec *)",
+      "Bash(cat /etc/shadow*)",
+      "Bash(cat /etc/passwd)",
+      "Bash(cat ~/.ssh/id_rsa*)",
+      "Bash(cat ~/.ssh/id_ed25519*)",
+      "Bash(cat ~/.aws/credentials*)",
+      "Bash(printenv AWS*)",
+      "Bash(printenv SECRET*)",
+      "Bash(printenv TOKEN*)",
+      "Bash(printenv PASSWORD*)"
+    ]
+  },
+  "env": {
+    "CLAUDE_ENV": "dev",
+    "LOG_DIR": "/Users/kennethreijnders/.claude/logs",
+    "PROTECTED_BRANCHES": "main:master:release:hotfix:production",
+    "REQUIRE_TESTS_BEFORE_COMMIT": "false",
+    "TERRAFORM_PLAN_REQUIRED": "true",
+    "PRODUCTION_NAMESPACES": "prod:production:prd",
+    "ASSUME_PROD_WHEN_UNKNOWN": "true",
+    "BLOCK_ON_MEDIUM": "1",
+    "NOTIFY_SLACK_MIN_LEVEL": "warn",
+    "SESSION_SUMMARY_MIN_CHANGES": "3",
+    "NOTIFICATION_APP_NAME": "Claude Code",
+    "MAX_OUTPUT_BYTES": "51200",
+    "LOG_MAX_BYTES": "10485760",
+    "PRODUCTION_AWS_ACCOUNTS": ""
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/git-guard.sh",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/infra-guard.sh",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/sql-guard.sh",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/migration-guard.sh",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/pre-bash.sh",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/infra-guard.sh",
+            "timeout": 10
+          },
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/file-guard.sh",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "WebFetch",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/web-guard.sh",
+            "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/file-guard.sh",
+            "timeout": 5
+          }
+        ]
+      }
+    ],
+    "PostToolUse": [
+      {
+        "matcher": "Bash|Write|Edit|MultiEdit",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/cicd-integration.sh",
+            "timeout": 15
+          },
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/post-audit.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Notification": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/notify.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ],
+    "Stop": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/session-end.sh",
+            "timeout": 30
+          }
+        ]
+      }
+    ],
+    "UserPromptSubmit": [
+      {
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash ~/.claude/hooks/user-prompt-guard.sh",
+            "timeout": 10
+          }
+        ]
+      }
+    ]
+  }
+}
