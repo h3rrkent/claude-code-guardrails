@@ -256,7 +256,7 @@
   },
   "env": {
     "CLAUDE_ENV": "dev",
-    "LOG_DIR": "/Users/kennethreijnders/.claude/logs",
+    "LOG_DIR": "~/.claude/logs",
     "PROTECTED_BRANCHES": "main:master:release:hotfix:production",
     "REQUIRE_TESTS_BEFORE_COMMIT": "false",
     "TERRAFORM_PLAN_REQUIRED": "true",
